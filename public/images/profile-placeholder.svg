@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg-pf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18181c"/><stop offset="1" stop-color="#09090a"/>
+    </linearGradient>
+    <radialGradient id="glow-pf" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff6a00" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#ff6a00" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#ff6a00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fill-pf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb066"/><stop offset="1" stop-color="#ff6a00"/>
+    </linearGradient>
+    <pattern id="grid-pf" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <filter id="soft-pf" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg-pf)"/>
+  <rect width="800" height="1000" fill="url(#grid-pf)"/>
+  <circle cx="400" cy="470" r="330" fill="url(#glow-pf)"/>
+  <g fill="none" stroke="#ff6a00" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <path d="M36 76V36h40"/><path d="M764 76V36h-40"/><path d="M36 924v40h40"/><path d="M764 924v40h-40"/>
+  </g>
+  <g fill="none" stroke="#ff6a00">
+    <circle cx="400" cy="470" r="244" stroke-opacity="0.18" stroke-dasharray="4 9"/>
+    <circle cx="400" cy="470" r="171" stroke-opacity="0.1"/>
+  </g>
+  <g transform="translate(604 942)" opacity="0.75">
+    <clipPath id="tape-pf"><rect width="140" height="12" rx="2"/></clipPath>
+    <g clip-path="url(#tape-pf)"><rect width="140" height="12" fill="#0a0a0b"/>
+      <path d="M-8 12 L0 0 H8 L0 12Z" fill="#ff6a00"/><path d="M8 12 L16 0 H24 L16 12Z" fill="#ff6a00"/><path d="M24 12 L32 0 H40 L32 12Z" fill="#ff6a00"/><path d="M40 12 L48 0 H56 L48 12Z" fill="#ff6a00"/><path d="M56 12 L64 0 H72 L64 12Z" fill="#ff6a00"/><path d="M72 12 L80 0 H88 L80 12Z" fill="#ff6a00"/><path d="M88 12 L96 0 H104 L96 12Z" fill="#ff6a00"/><path d="M104 12 L112 0 H120 L112 12Z" fill="#ff6a00"/><path d="M120 12 L128 0 H136 L128 12Z" fill="#ff6a00"/><path d="M136 12 L144 0 H152 L144 12Z" fill="#ff6a00"/>
+    </g>
+  </g>
+  <clipPath id="torso"><path d="M150 1000C150 790 262 668 400 668C538 668 650 790 650 1000Z"/></clipPath>
+  <path d="M150 1000C150 790 262 668 400 668C538 668 650 790 650 1000Z" fill="#1d1d21"/>
+  <g clip-path="url(#torso)">
+    <path d="M232 700 330 1000H150V780Z" fill="#ff6a00" opacity="0.92"/>
+    <path d="M568 700 470 1000H650V780Z" fill="#ff6a00" opacity="0.92"/>
+    <rect x="150" y="860" width="500" height="26" fill="#d6d6dc" opacity="0.55"/>
+    <rect x="150" y="920" width="500" height="26" fill="#d6d6dc" opacity="0.55"/>
+    <path d="M400 668v332" stroke="#0a0a0b" stroke-opacity="0.4" stroke-width="4"/>
+  </g>
+  <path d="M352 600h96v90c-16 14-80 14-96 0Z" fill="#26262b"/>
+  <circle cx="400" cy="500" r="104" fill="#2a2a2f"/>
+  <g filter="url(#soft-pf)" opacity="0.7"><path d="M284 452a116 112 0 0 1 232 0Z" fill="url(#fill-pf)"/></g><path d="M284 452a116 112 0 0 1 232 0Z" fill="url(#fill-pf)"/>
+  <path d="M392 342h16v110h-16z" fill="#0a0a0b" opacity="0.25"/>
+  <path d="M262 452Q400 436 540 452L548 474Q400 458 254 474Z" fill="#ff6a00"/>
+  <path d="M262 452Q400 436 540 452" fill="none" stroke="#ffb066" stroke-width="3" opacity="0.7"/>
+  <g fill="none" stroke="#ff6a00" stroke-opacity="0.35" stroke-width="2">
+    <path d="M250 640h-90M550 640h90"/>
+    <circle cx="400" cy="480" r="190" stroke-dasharray="3 10"/>
+  </g>
+</svg>

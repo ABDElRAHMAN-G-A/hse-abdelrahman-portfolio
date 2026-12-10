@@ -1,0 +1,289 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/space-grotesk';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/cairo';
+
+/* ------------------------------------------------------------------ */
+/*  Design tokens                                                      */
+/* ------------------------------------------------------------------ */
+@theme {
+  --font-display: 'Space Grotesk Variable', 'Cairo Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Inter Variable', 'Cairo Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-brand: 'Space Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: 'Cairo Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
+
+  /* Matte black / charcoal */
+  --color-ink-950: #050506;
+  --color-ink-900: #0a0a0b;
+  --color-ink-850: #0e0e10;
+  --color-ink-800: #131316;
+  --color-ink-750: #18181b;
+  --color-ink-700: #1e1e22;
+  --color-ink-600: #2a2a2f;
+  --color-ink-500: #3b3b42;
+
+  /* Neutral text greys (all ≥ 4.5:1 on ink-900 from 400 upwards) */
+  --color-steel-500: #75757e;
+  --color-steel-400: #93939c;
+  --color-steel-300: #b4b4bc;
+  --color-steel-200: #d6d6dc;
+  --color-steel-100: #ededf1;
+
+  /* Safety orange */
+  --color-safety-200: #ffd3ab;
+  --color-safety-300: #ffb066;
+  --color-safety-400: #ff8a2b;
+  --color-safety-500: #ff6a00;
+  --color-safety-600: #e65c00;
+  --color-safety-700: #b34700;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-marquee: marquee 45s linear infinite;
+  --animate-scan: scan 3.2s var(--ease-out-expo) infinite;
+  --animate-pulse-soft: pulse-soft 2.8s ease-in-out infinite;
+  --animate-spin-slow: spin 18s linear infinite;
+  --animate-progress: progress 2.6s ease-in-out infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translate3d(0, 0, 0);
+    }
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+  @keyframes scan {
+    0% {
+      transform: translateY(-100%);
+      opacity: 0;
+    }
+    15% {
+      opacity: 1;
+    }
+    85% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(100%);
+      opacity: 0;
+    }
+  }
+  @keyframes progress {
+    0% {
+      transform: translateX(-110%);
+    }
+    100% {
+      transform: translateX(310%);
+    }
+  }
+  @keyframes pulse-soft {
+    0%,
+    100% {
+      opacity: 0.55;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.06);
+    }
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Base                                                               */
+/* ------------------------------------------------------------------ */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+    background-color: var(--color-ink-900);
+  }
+
+  /* Arabic uses Cairo for every role except the Latin brand wordmark */
+  html[dir='rtl'] {
+    --font-display: 'Cairo Variable', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Cairo Variable', ui-sans-serif, system-ui, sans-serif;
+  }
+
+  body {
+    min-height: 100svh;
+    background-color: var(--color-ink-900);
+    color: var(--color-steel-200);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  html[dir='rtl'] body {
+    line-height: 1.7;
+  }
+
+  ::selection {
+    background: var(--color-safety-500);
+    color: var(--color-ink-950);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-safety-400);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  section[id] {
+    scroll-margin-top: 0;
+  }
+
+  /* Letter-spacing breaks Arabic letter joining — neutralise it in RTL */
+  [dir='rtl'] [class*='tracking-']:not(.keep-tracking) {
+    letter-spacing: 0;
+  }
+
+  /* Thin industrial scrollbar */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-ink-500) var(--color-ink-900);
+  }
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  *::-webkit-scrollbar-track {
+    background: var(--color-ink-900);
+  }
+  *::-webkit-scrollbar-thumb {
+    background: var(--color-ink-500);
+    border-radius: 999px;
+    border: 2px solid var(--color-ink-900);
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background: var(--color-safety-600);
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Custom utilities                                                   */
+/* ------------------------------------------------------------------ */
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+@utility bg-grid-fine {
+  background-image:
+    linear-gradient(to right, rgb(255 106 0 / 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 106 0 / 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@utility bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@utility hazard-stripes {
+  background-image: repeating-linear-gradient(-45deg, var(--color-safety-500) 0 12px, var(--color-ink-950) 12px 24px);
+}
+
+@utility text-glow {
+  text-shadow:
+    0 0 18px rgb(255 106 0 / 0.55),
+    0 0 48px rgb(255 106 0 / 0.3);
+}
+
+@utility box-glow {
+  box-shadow:
+    0 0 0 1px rgb(255 106 0 / 0.35),
+    0 10px 40px -10px rgb(255 106 0 / 0.55);
+}
+
+@utility text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgb(255 255 255 / 0.85);
+}
+
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.2;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+
+  &:where([dir='rtl'] *) {
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    letter-spacing: 0;
+    font-weight: 600;
+  }
+}
+
+/* Cursor-following orange border + glow for cards (see SpotlightCard.jsx) */
+@utility spotlight {
+  position: relative;
+  isolation: isolate;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    border-radius: inherit;
+    padding: 1px;
+    background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgb(255 138 43 / 0.75), transparent 42%);
+    -webkit-mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+      linear-gradient(#000 0 0) content-box exclude,
+      linear-gradient(#000 0 0);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background: radial-gradient(560px circle at var(--mx, 50%) var(--my, 50%), rgb(255 106 0 / 0.1), transparent 45%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+  }
+
+  &:hover::before,
+  &:hover::after,
+  &:focus-within::before,
+  &:focus-within::after {
+    opacity: 1;
+  }
+}
+
+/* Marquee runs the opposite way for Arabic */
+[dir='rtl'] .marquee-track {
+  animation-direction: reverse;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Reduced motion                                                     */
+/* ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

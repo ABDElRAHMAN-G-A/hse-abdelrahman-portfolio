@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg-esd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18181c"/><stop offset="1" stop-color="#09090a"/>
+    </linearGradient>
+    <radialGradient id="glow-esd" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff6a00" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#ff6a00" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#ff6a00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fill-esd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb066"/><stop offset="1" stop-color="#ff6a00"/>
+    </linearGradient>
+    <pattern id="grid-esd" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <filter id="soft-esd" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg-esd)"/>
+  <rect width="800" height="500" fill="url(#grid-esd)"/>
+  <circle cx="400" cy="250" r="240" fill="url(#glow-esd)"/>
+  <g fill="none" stroke="#ff6a00" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <path d="M36 76V36h40"/><path d="M764 76V36h-40"/><path d="M36 424v40h40"/><path d="M764 424v40h-40"/>
+  </g>
+  <g fill="none" stroke="#ff6a00">
+    <circle cx="400" cy="250" r="177" stroke-opacity="0.18" stroke-dasharray="4 9"/>
+    <circle cx="400" cy="250" r="124" stroke-opacity="0.1"/>
+  </g>
+  <g transform="translate(604 442)" opacity="0.75">
+    <clipPath id="tape-esd"><rect width="140" height="12" rx="2"/></clipPath>
+    <g clip-path="url(#tape-esd)"><rect width="140" height="12" fill="#0a0a0b"/>
+      <path d="M-8 12 L0 0 H8 L0 12Z" fill="#ff6a00"/><path d="M8 12 L16 0 H24 L16 12Z" fill="#ff6a00"/><path d="M24 12 L32 0 H40 L32 12Z" fill="#ff6a00"/><path d="M40 12 L48 0 H56 L48 12Z" fill="#ff6a00"/><path d="M56 12 L64 0 H72 L64 12Z" fill="#ff6a00"/><path d="M72 12 L80 0 H88 L80 12Z" fill="#ff6a00"/><path d="M88 12 L96 0 H104 L96 12Z" fill="#ff6a00"/><path d="M104 12 L112 0 H120 L112 12Z" fill="#ff6a00"/><path d="M120 12 L128 0 H136 L128 12Z" fill="#ff6a00"/><path d="M136 12 L144 0 H152 L144 12Z" fill="#ff6a00"/>
+    </g>
+  </g>
+  <path d="M150 312 c8 -26 26 -26 26 0 s18 26 26 0 c8 -26 26 -26 26 0 s18 26 26 0 c8 -26 26 -26 26 0 s18 26 26 0 c8 -26 26 -26 26 0 s18 26 26 0 L306 250" fill="none" stroke="#ff8a2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="128" cy="314" rx="24" ry="38" fill="none" stroke="#ff6a00" stroke-width="7"/>
+  <path d="M350 156v24M350 320v24 M306 200h24M470 200h24 M375 156v24M375 320v24 M306 225h24M470 225h24 M400 156v24M400 320v24 M306 250h24M470 250h24 M425 156v24M425 320v24 M306 275h24M470 275h24 M450 156v24M450 320v24 M306 300h24M470 300h24" stroke="#ff6a00" stroke-width="6" stroke-linecap="round"/>
+  <g filter="url(#soft-esd)" opacity="0.7"><rect x="330" y="180" width="140" height="140" rx="14" fill="#141417" stroke="#ff6a00" stroke-width="5"/></g><rect x="330" y="180" width="140" height="140" rx="14" fill="#141417" stroke="#ff6a00" stroke-width="5"/>
+  <rect x="358" y="208" width="84" height="84" rx="8" fill="none" stroke="#ff6a00" stroke-opacity="0.5" stroke-width="3"/>
+  <path d="M408 220 382 256h20l-10 30 30-42h-20l10-24z" fill="url(#fill-esd)"/>
+  <path d="M494 250H580V306" fill="none" stroke="#ff6a00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M552 306h56M562 320h36M572 334h16" stroke="#ff6a00" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#fff1e2" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <path d="M310 150l-18-18M330 140l-6-24M296 170l-24-6"/>
+  </g>
+</svg>

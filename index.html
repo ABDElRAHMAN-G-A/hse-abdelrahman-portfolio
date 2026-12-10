@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!-- Primary SEO -->
+    <title>Abdel Rahman Gamal | HSE ABD EL RAHMAN — HSE Professional</title>
+    <meta
+      name="description"
+      content="Abdel Rahman Gamal (HSE ABD EL RAHMAN) — HSE professional focused on occupational safety, risk assessment, fire safety, electrical, chemical, lithium battery and ESD safety, and worker safety training. Understand the Hazard. Prevent the Accident. Protect Life."
+    />
+    <meta
+      name="keywords"
+      content="HSE, Health and Safety, Occupational Safety, Risk Assessment, Fire Safety, Electrical Safety, Lithium Battery Safety, Chemical Safety, PPE, Emergency Response, Safety Training, Accident Investigation, ESD Safety, OSHA, السلامة والصحة المهنية, عبد الرحمن جمال"
+    />
+    <meta name="author" content="Abdel Rahman Gamal" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0a0a0b" />
+    <meta name="color-scheme" content="dark" />
+    <!-- SEO:canonical -->
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="HSE ABD EL RAHMAN" />
+    <meta property="og:title" content="HSE ABD EL RAHMAN — Abdel Rahman Gamal, HSE Professional" />
+    <meta
+      property="og:description"
+      content="Understand the Hazard. Prevent the Accident. Protect Life. Portfolio of HSE professional Abdel Rahman Gamal."
+    />
+    <meta property="og:image" content="__SITE_URL__/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="HSE ABD EL RAHMAN — Understand the Hazard. Prevent the Accident. Protect Life."
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_EG" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="HSE ABD EL RAHMAN — Abdel Rahman Gamal, HSE Professional" />
+    <meta name="twitter:description" content="Understand the Hazard. Prevent the Accident. Protect Life." />
+    <meta name="twitter:image" content="__SITE_URL__/og-image.png" />
+
+    <!-- Icons & manifest -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+
+    <!-- Structured data (only facts provided by the site owner) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Abdel Rahman Gamal",
+        "alternateName": ["HSE ABD EL RAHMAN", "عبد الرحمن جمال"],
+        "jobTitle": "HSE Professional",
+        "description": "HSE professional focused on occupational safety, risk prevention, worker awareness and industrial safety.",
+        "url": "__SITE_URL__/",
+        "knowsAbout": [
+          "Fire Safety",
+          "Risk Assessment",
+          "Electrical Safety",
+          "Lithium Battery Safety",
+          "Chemical Safety",
+          "Personal Protective Equipment (PPE)",
+          "Emergency Response",
+          "Safety Training",
+          "Accident Investigation",
+          "ESD Safety"
+        ],
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "name": "OSHA Certification",
+          "credentialCategory": "certificate"
+        }
+      }
+    </script>
+
+    <!-- Set language + direction before first paint (avoids an LTR/RTL flash) -->
+    <script>
+      ;(function () {
+        try {
+          var param = new URLSearchParams(window.location.search).get('lang')
+          var saved = window.localStorage.getItem('hse-lang')
+          var browser = (navigator.language || '').toLowerCase().indexOf('ar') === 0 ? 'ar' : 'en'
+          var lang = param === 'ar' || param === 'en' ? param : saved === 'ar' || saved === 'en' ? saved : browser
+          document.documentElement.lang = lang
+          document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'
+        } catch (e) {
+          /* keep defaults */
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <div style="padding: 24px; font-family: system-ui, sans-serif; background: #0a0a0b; color: #fff">
+        HSE ABD EL RAHMAN — Abdel Rahman Gamal, HSE Professional. Please enable JavaScript to view the full interactive
+        portfolio.
+      </div>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
