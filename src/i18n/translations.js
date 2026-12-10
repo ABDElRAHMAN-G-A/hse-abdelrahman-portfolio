@@ -5,9 +5,9 @@
 export const translations = {
   en: {
     meta: {
-      title: 'Abdel Rahman Gamal | HSE ABD EL RAHMAN — HSE Professional',
+      title: 'Abdel Rahman Gamal | HSE ABD EL RAHMAN — HSE Supervisor',
       description:
-        'Abdel Rahman Gamal (HSE ABD EL RAHMAN) — HSE professional focused on occupational safety, risk prevention, worker awareness and industrial safety. Understand the Hazard. Prevent the Accident. Protect Life.',
+        'Abdel Rahman Gamal (HSE ABD EL RAHMAN) — HSE Supervisor focused on occupational safety, risk prevention, worker awareness and industrial safety. Understand the Hazard. Prevent the Accident. Protect Life.',
     },
     a11y: {
       skip: 'Skip to main content',
@@ -35,7 +35,7 @@ export const translations = {
     hero: {
       eyebrow: 'Health · Safety · Environment',
       intro:
-        'HSE professional focused on occupational safety, risk prevention and worker awareness — helping workplaces see hazards before they become accidents, so every shift ends with everyone going home safe.',
+        'HSE Supervisor focused on occupational safety, risk prevention and worker awareness — helping workplaces see hazards before they become accidents, so every shift ends with everyone going home safe.',
       ctaPrimary: 'Explore My Work',
       ctaSecondary: 'Download CV',
       badge: 'OSHA Certified',
@@ -45,7 +45,7 @@ export const translations = {
     about: {
       eyebrow: 'About Me',
       title: 'Safety is not a department. It is a mindset.',
-      lead: 'I’m Abdel Rahman Gamal, an HSE professional dedicated to occupational safety, risk prevention and protecting the people who make every workplace run.',
+      lead: 'I’m Abdel Rahman Gamal, an HSE Supervisor dedicated to occupational safety, risk prevention and protecting the people who make every workplace run.',
       body: [
         'My work starts with understanding how hazards appear on the ground — where they come from, when they show up and who they can hurt. I then turn that understanding into practical controls, clear instructions and training that workers actually remember on the job.',
         'I believe accidents are preventable when people truly understand the hazard, and that a strong safety culture is built step by step: one awareness talk, one inspection and one safe habit at a time.',
@@ -154,7 +154,7 @@ export const translations = {
       },
     },
     footer: {
-      tagline: 'HSE professional — occupational safety, risk prevention and worker awareness.',
+      tagline: 'HSE Supervisor — occupational safety, risk prevention and worker awareness.',
       quickLinks: 'Quick links',
       language: 'Language',
       rights: 'All rights reserved.',
@@ -164,9 +164,9 @@ export const translations = {
 
   ar: {
     meta: {
-      title: 'عبد الرحمن جمال | HSE ABD EL RAHMAN — أخصائي صحة وسلامة مهنية',
+      title: 'عبد الرحمن جمال | HSE ABD EL RAHMAN — مشرف صحة وسلامة مهنية',
       description:
-        'عبد الرحمن جمال (HSE ABD EL RAHMAN) — أخصائي صحة وسلامة مهنية، يركز على السلامة المهنية والوقاية من المخاطر وتوعية العاملين والسلامة الصناعية. افهم الخطر. امنع الحادثة. احمِ الحياة.',
+        'عبد الرحمن جمال (HSE ABD EL RAHMAN) — مشرف صحة وسلامة مهنية، يركز على السلامة المهنية والوقاية من المخاطر وتوعية العاملين والسلامة الصناعية. افهم الخطر. امنع الحادثة. احمِ الحياة.',
     },
     a11y: {
       skip: 'انتقل إلى المحتوى الرئيسي',
@@ -194,7 +194,7 @@ export const translations = {
     hero: {
       eyebrow: 'الصحة · السلامة · البيئة',
       intro:
-        'أخصائي صحة وسلامة مهنية، أركّز على السلامة المهنية والوقاية من المخاطر وتوعية العاملين — بساعد أماكن العمل تكتشف الخطر قبل ما يتحول لحادثة، علشان كل وردية تخلص والكل راجع بيته بأمان.',
+        'مشرف صحة وسلامة مهنية، أركّز على السلامة المهنية والوقاية من المخاطر وتوعية العاملين — بساعد أماكن العمل تكتشف الخطر قبل ما يتحول لحادثة، علشان كل وردية تخلص والكل راجع بيته بأمان.',
       ctaPrimary: 'استكشف أعمالي',
       ctaSecondary: 'تحميل السيرة الذاتية',
       badge: 'حاصل على شهادة OSHA',
@@ -204,7 +204,7 @@ export const translations = {
     about: {
       eyebrow: 'نبذة عني',
       title: 'السلامة مش قسم في الشركة… السلامة طريقة تفكير.',
-      lead: 'أنا عبد الرحمن جمال، أخصائي صحة وسلامة مهنية (HSE)، شغلي الأساسي هو السلامة المهنية والوقاية من المخاطر وحماية الناس اللي بيشغّلوا كل موقع عمل.',
+      lead: 'أنا عبد الرحمن جمال، مشرف صحة وسلامة مهنية (HSE)، شغلي الأساسي هو السلامة المهنية والوقاية من المخاطر وحماية الناس اللي بيشغّلوا كل موقع عمل.',
       body: [
         'بيبدأ شغلي بفهم الخطر على أرض الواقع: بييجي منين، وبيظهر إمتى، وممكن يأذي مين. بعدها بحوّل الفهم ده لإجراءات تحكم عملية، وتعليمات واضحة، وتدريب يفضل في ذهن العامل وهو بيشتغل.',
         'مؤمن إن الحوادث ممكن نمنعها لما الناس تفهم الخطر بجد، وإن ثقافة السلامة القوية بتتبني خطوة بخطوة: كلمة توعية، وجولة تفتيش، وعادة آمنة كل يوم.',
@@ -312,7 +312,7 @@ export const translations = {
       },
     },
     footer: {
-      tagline: 'أخصائي صحة وسلامة مهنية — السلامة المهنية، والوقاية من المخاطر، وتوعية العاملين.',
+      tagline: 'مشرف صحة وسلامة مهنية — السلامة المهنية، والوقاية من المخاطر، وتوعية العاملين.',
       quickLinks: 'روابط سريعة',
       language: 'اللغة',
       rights: 'جميع الحقوق محفوظة.',

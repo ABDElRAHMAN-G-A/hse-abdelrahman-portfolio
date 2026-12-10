@@ -2,7 +2,7 @@
   "name": "hse-abdelrahman-portfolio",
   "private": true,
   "version": "1.0.0",
-  "description": "HSE ABD EL RAHMAN — bilingual (English / Arabic) HSE professional portfolio for Abdel Rahman Gamal.",
+  "description": "HSE ABD EL RAHMAN — bilingual (English / Arabic) HSE Supervisor portfolio for Abdel Rahman Gamal.",
   "type": "module",
   "scripts": {
     "dev": "vite",

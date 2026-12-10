@@ -9,7 +9,7 @@
 export const profile = {
   brand: 'HSE ABD EL RAHMAN',
   name: { en: 'Abdel Rahman Gamal', ar: 'عبد الرحمن جمال' },
-  role: { en: 'HSE Professional', ar: 'أخصائي صحة وسلامة مهنية' },
+  role: { en: 'HSE Supervisor', ar: 'مشرف صحة وسلامة مهنية' },
   slogan: {
     en: ['Understand the Hazard.', 'Prevent the Accident.', 'Protect Life.'],
     ar: ['افهم الخطر.', 'امنع الحادثة.', 'احمِ الحياة.'],

@@ -2,7 +2,7 @@
 
 > **Understand the Hazard. Prevent the Accident. Protect Life.**
 
-The bilingual (English / Arabic) portfolio website of **Abdel Rahman Gamal**, HSE Professional.
+The bilingual (English / Arabic) portfolio website of **Abdel Rahman Gamal**, HSE Supervisor.
 It has a dark industrial design with safety-orange accents, a lightweight 3D hero, and a full right-to-left Arabic layout.
 
 ## Features
