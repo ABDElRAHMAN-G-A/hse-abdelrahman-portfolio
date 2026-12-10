@@ -3,7 +3,7 @@ import { ArrowUpRight, Check, Copy, Download, Mail, Send } from 'lucide-react'
 import SectionHeading from '../ui/SectionHeading'
 import SpotlightCard from '../ui/SpotlightCard'
 import { ButtonContent } from '../ui/Button'
-import { LinkedInIcon, WhatsAppIcon } from '../ui/BrandIcons'
+import { WhatsAppIcon } from '../ui/BrandIcons'
 import { Reveal, Stagger, StaggerItem } from '../ui/Reveal'
 import { useLanguage } from '../../i18n/context'
 import { profile } from '../../data/profile'
@@ -11,10 +11,10 @@ import { asset } from '../../lib/asset'
 import { mailtoHref, whatsappHref } from '../../lib/contact'
 import { buttonClass } from '../../lib/ui'
 
-function ContactCard({ icon: Icon, label, value, href, external, download, ltrValue, highlight, children }) {
+function ContactCard({ icon: Icon, label, value, href, external, download, ltrValue, highlight, className, children }) {
   const { t } = useLanguage()
   return (
-    <StaggerItem as="li">
+    <StaggerItem as="li" className={className}>
       <SpotlightCard className={`group flex items-center gap-4 p-5 ${highlight ? '!border-safety-500/35' : ''}`}>
         <span
           className={`grid size-12 shrink-0 place-items-center rounded-xl ring-1 transition ${
@@ -207,17 +207,10 @@ export default function Contact() {
               value={contact.email}
               href={`mailto:${contact.email}`}
               ltrValue
+              className="sm:col-span-2 lg:col-span-1"
             >
               <CopyEmailButton />
             </ContactCard>
-            <ContactCard
-              icon={LinkedInIcon}
-              label={t.contact.linkedin}
-              value={contact.linkedinLabel}
-              href={contact.linkedin}
-              external
-              ltrValue
-            />
             <ContactCard
               icon={WhatsAppIcon}
               label={t.contact.whatsapp}

@@ -18,7 +18,7 @@ It has a dark industrial design with safety-orange accents, a lightweight 3D her
 - **Animation**: cinematic hero entrance, scroll reveals, parallax, cursor-following glow cards, 3D-tilt project cards, a scroll-progress bar and a safety-tape marquee.
 - **Honest counters**: the numbers are calculated from the site's own content (skills, projects, certifications). No invented statistics.
 - **Project details**: each project opens an accessible dialog with focus trapping, Escape to close and focus restore.
-- **Contact**: email (with a copy button), LinkedIn, WhatsApp, CV download, and a contact form that opens the visitor's email app. No backend is needed.
+- **Contact**: email (with a copy button), WhatsApp, CV download, and a contact form that opens the visitor's email app. No backend is needed.
 - **SEO**:
   - Meta description and keywords.
   - Open Graph and Twitter cards with a 1200×630 preview image.
@@ -49,7 +49,7 @@ All personal content lives in **`src/data/`**, one file per topic. Text written 
 
 | File                         | What it controls                                                                  |
 | ---------------------------- | --------------------------------------------------------------------------------- |
-| `src/data/profile.js`        | Name, role, slogan, photo, CV file, email, LinkedIn, WhatsApp                     |
+| `src/data/profile.js`        | Name, role, slogan, photo, CV file, email, WhatsApp                               |
 | `src/data/skills.js`         | The 10 professional skills (icon, title, description)                             |
 | `src/data/certifications.js` | Certifications. Issuer, date, ID and verification link appear only once filled in |
 | `src/data/experience.js`     | Experience cards and the "My HSE approach" steps                                  |
@@ -64,7 +64,6 @@ These are marked `PLACEHOLDER` in the code.
 - [ ] **Photo**: add your photo to `public/images/` and update `photo` in `profile.js`. Then set `photoIsPlaceholder: false`.
 - [ ] **CV**: replace `public/cv/Abdel-Rahman-Gamal-CV.pdf` with your real CV. Keep the same file name, or update `cv.file`.
 - [ ] **Email**: set `contact.email` in `profile.js`.
-- [ ] **LinkedIn**: set `contact.linkedin` (full profile URL) and `contact.linkedinLabel` in `profile.js`.
 - [ ] **WhatsApp**: set `contact.whatsapp` (digits only, with country code, e.g. `2010XXXXXXXX`) and `contact.whatsappLabel` in `profile.js`.
 - [ ] **Experience**: fill in the company, location and period in `experience.js`, and adjust the responsibilities to match your real work.
 - [ ] **OSHA certificate** (optional): add the issuer, date, credential ID and verification link in `certifications.js`.

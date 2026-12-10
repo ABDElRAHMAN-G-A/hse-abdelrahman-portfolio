@@ -15,23 +15,18 @@ export const profile = {
     ar: ['افهم الخطر.', 'امنع الحادثة.', 'احمِ الحياة.'],
   },
 
-  // PLACEHOLDER — put your photo in /public/images/ and update the path,
-  // e.g. 'images/abdelrahman.jpg', then set photoIsPlaceholder to false.
-  photo: 'images/profile-placeholder.svg',
-  photoIsPlaceholder: true,
+  // Profile photo in /public/images/ (4:5 portrait, 800 x 1000).
+  photo: 'images/abdel-rahman-gamal.jpg',
+  photoIsPlaceholder: false,
 
   cv: {
-    // PLACEHOLDER — replace /public/cv/Abdel-Rahman-Gamal-CV.pdf with your real CV.
+    // The CV file in /public/cv/.
     file: 'cv/Abdel-Rahman-Gamal-CV.pdf',
     downloadName: 'Abdel-Rahman-Gamal-HSE-CV.pdf',
   },
 
   contact: {
     email: 'Frankog629@gmail.com',
-
-    // PLACEHOLDER — full LinkedIn profile URL, e.g. 'https://www.linkedin.com/in/your-id'
-    linkedin: 'https://www.linkedin.com/',
-    linkedinLabel: 'linkedin.com/in/your-profile',
 
     // WhatsApp number in international format, digits only
     // (country code + number without its leading 0, no "+" or spaces).

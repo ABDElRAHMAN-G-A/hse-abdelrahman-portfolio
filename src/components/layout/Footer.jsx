@@ -2,7 +2,7 @@ import { ArrowUp, Mail, Download } from 'lucide-react'
 import Logo from '../ui/Logo'
 import BackToTop from './BackToTop'
 import LanguageSwitcher from '../ui/LanguageSwitcher'
-import { LinkedInIcon, WhatsAppIcon } from '../ui/BrandIcons'
+import { WhatsAppIcon } from '../ui/BrandIcons'
 import { useLanguage } from '../../i18n/context'
 import { NAV_SECTIONS } from '../../lib/sections'
 import { profile } from '../../data/profile'
@@ -19,12 +19,6 @@ export default function Footer() {
       href: `mailto:${profile.contact.email}`,
       label: t.contact.email,
       icon: <Mail className="size-[18px]" aria-hidden="true" />,
-    },
-    {
-      href: profile.contact.linkedin,
-      label: t.contact.linkedin,
-      icon: <LinkedInIcon className="size-4" />,
-      external: true,
     },
     {
       href: whatsappHref(t.contact.whatsappMessage),

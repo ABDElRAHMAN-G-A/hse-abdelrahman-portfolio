@@ -4,7 +4,7 @@ import { Download, Menu, X, ArrowUpRight, Mail } from 'lucide-react'
 import Logo from '../ui/Logo'
 import LanguageSwitcher from '../ui/LanguageSwitcher'
 import LanguageToggle from '../ui/LanguageToggle'
-import { LinkedInIcon, WhatsAppIcon } from '../ui/BrandIcons'
+import { WhatsAppIcon } from '../ui/BrandIcons'
 import { useLanguage } from '../../i18n/context'
 import { NAV_SECTIONS } from '../../lib/sections'
 import { useActiveSection, useMediaQuery, useScrollLock, useScrolledPast } from '../../lib/hooks'
@@ -215,9 +215,6 @@ function MobileMenu({ open, onNavigate, active }) {
             <div className="flex items-center justify-center gap-3">
               <SocialButton href={`mailto:${profile.contact.email}`} label={t.contact.email}>
                 <Mail className="size-5" aria-hidden="true" />
-              </SocialButton>
-              <SocialButton href={profile.contact.linkedin} label={t.contact.linkedin} external>
-                <LinkedInIcon className="size-[18px]" />
               </SocialButton>
               <SocialButton href={whatsappHref(t.contact.whatsappMessage)} label={t.contact.whatsapp} external>
                 <WhatsAppIcon className="size-5" />
