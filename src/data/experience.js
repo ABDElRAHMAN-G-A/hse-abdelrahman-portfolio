@@ -11,7 +11,7 @@ export const experience = [
     id: 'position-1',
     current: true,
     role: { en: 'HSE Supervisor', ar: 'مشرف صحة وسلامة مهنية' },
-    company: { en: 'Wadi El Silicon for Electronic Industries', ar: 'شركة وادي السيليكون للصناعات الإلكترونية' },
+    company: { en: 'Silicon Valley', ar: 'وادي السيليكون' },
     location: { en: 'Egypt', ar: 'مصر' },
     period: { en: 'November 2025 — Present', ar: 'نوفمبر 2025 — حتى الآن' },
     summary: {
@@ -62,6 +62,33 @@ export const experience = [
     ],
     // Skill ids from skills.js, limited to skills named in the responsibilities above.
     tags: ['risk', 'training', 'fire', 'ppe', 'electrical', 'lithium', 'esd', 'emergency'],
+  },
+  {
+    id: 'position-2',
+    current: false,
+    role: { en: 'HSE Supervisor', ar: 'مشرف صحة وسلامة مهنية' },
+    company: { en: 'El-Nouran General Supplies Company', ar: 'شركة النوران للتوريدات العامة' },
+    period: { en: 'February 2020 — January 2023', ar: 'فبراير 2020 — يناير 2023' },
+    responsibilities: [
+      {
+        en: 'Supervised workplace safety procedures across multiple sites.',
+        ar: 'الإشراف على إجراءات السلامة في أماكن العمل عبر عدة مواقع.',
+      },
+      {
+        en: 'Conducted risk assessments and safety inspections.',
+        ar: 'إجراء تقييمات المخاطر وعمليات التفتيش على السلامة.',
+      },
+      {
+        en: 'Trained employees on occupational safety and emergency response.',
+        ar: 'تدريب الموظفين على السلامة المهنية والاستجابة للطوارئ.',
+      },
+      {
+        en: 'Reduced workplace hazards by implementing proactive safety measures.',
+        ar: 'الحد من مخاطر بيئة العمل من خلال تطبيق إجراءات سلامة استباقية.',
+      },
+    ],
+    // Skill ids from skills.js, limited to skills named in the responsibilities above.
+    tags: ['risk', 'training', 'emergency'],
   },
 ]
 

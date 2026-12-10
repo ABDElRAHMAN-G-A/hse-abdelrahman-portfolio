@@ -28,10 +28,12 @@ function ExperienceCard({ item }) {
                   <Building2 aria-hidden="true" className="size-4 text-safety-500" />
                   {pick(item.company)}
                 </span>
-                <span className="inline-flex items-center gap-1.5">
-                  <MapPin aria-hidden="true" className="size-4 text-safety-500" />
-                  {pick(item.location)}
-                </span>
+                {item.location && (
+                  <span className="inline-flex items-center gap-1.5">
+                    <MapPin aria-hidden="true" className="size-4 text-safety-500" />
+                    {pick(item.location)}
+                  </span>
+                )}
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-2 sm:flex-col sm:items-end">

@@ -27,16 +27,15 @@ export const profile = {
   },
 
   contact: {
-    // PLACEHOLDER — your real e-mail address.
-    email: 'abdelrahman.hse@example.com',
+    email: 'Frankog629@gmail.com',
 
     // PLACEHOLDER — full LinkedIn profile URL, e.g. 'https://www.linkedin.com/in/your-id'
     linkedin: 'https://www.linkedin.com/',
     linkedinLabel: 'linkedin.com/in/your-profile',
 
-    // PLACEHOLDER — WhatsApp number in international format, digits only
-    // (country code + number, no "+" or spaces), e.g. '2010XXXXXXXX'.
-    whatsapp: '',
-    whatsappLabel: '+20 1XX XXX XXXX',
+    // WhatsApp number in international format, digits only
+    // (country code + number without its leading 0, no "+" or spaces).
+    whatsapp: '201113059906',
+    whatsappLabel: '+20 1113059906',
   },
 }

@@ -23,7 +23,7 @@ export const certifications = [
       { en: 'Safe work practices', ar: 'ممارسات العمل الآمن' },
     ],
     // Optional — fill in when available (leave '' to hide):
-    issuer: { en: '', ar: '' }, // e.g. training provider name
+    issuer: { en: 'Master International Academy', ar: 'Master International Academy' }, // training provider
     date: '', // e.g. '2025'
     credentialId: '', // e.g. certificate number
     credentialUrl: '', // e.g. verification link
