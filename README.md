@@ -68,7 +68,7 @@ These are marked `PLACEHOLDER` in the code.
 - [ ] **Experience**: fill in the company, location and period in `experience.js`, and adjust the responsibilities to match your real work.
 - [ ] **OSHA certificate** (optional): add the issuer, date, credential ID and verification link in `certifications.js`.
 - [ ] **Project images** (optional): replace the SVG illustrations in `public/images/projects/` with real photos and update the `image` paths.
-- [ ] **Site URL**: once the site is deployed, set `VITE_SITE_URL` in `.env` (e.g. `https://www.your-domain.com`). This makes the canonical link, Open Graph and structured-data URLs absolute.
+- [ ] **Site URL**: on GitHub Pages this is set automatically by the deploy workflow. On another host, set `VITE_SITE_URL` (e.g. `https://www.your-domain.com`) in `.env` or in the host's environment variables. This makes the canonical link, Open Graph and structured-data URLs absolute.
 
 ## Project structure
 
@@ -91,4 +91,4 @@ src/
 `npm run build` produces a static site in `dist/` that uses relative paths. You can host it on any static host:
 
 - **Netlify / Vercel / Cloudflare Pages**: build command `npm run build`, output directory `dist`.
-- **GitHub Pages**: publish the contents of `dist/`. This works from a sub-folder too.
+- **GitHub Pages** (set up): `.github/workflows/deploy.yml` builds and publishes the site on every push to `main`. One-time setup: repository **Settings → Pages → Build and deployment → Source: GitHub Actions**. The live site is at `https://abdelrahman-g-a.github.io/hse-abdelrahman-portfolio/`, and each run is listed under the **Actions** tab.
