@@ -1,9 +1,7 @@
 /**
  * PROFESSIONAL EXPERIENCE — editable cards.
  *
- * PLACEHOLDER values (company, location, period) must be replaced with your
- * real information. Responsibilities are written from your listed skills —
- * adjust them to match what you actually do in each role.
+ * Every text has an English (en) and an Arabic (ar) version — keep both.
  *
  * To add another position, copy the object below and change its `id`.
  * Cards appear in the same order as this list (put the most recent first).
@@ -12,37 +10,58 @@ export const experience = [
   {
     id: 'position-1',
     current: true,
-    role: { en: 'HSE Professional', ar: 'أخصائي صحة وسلامة مهنية' },
-    company: { en: 'Company Name', ar: 'اسم الشركة' }, // PLACEHOLDER
-    location: { en: 'City, Country', ar: 'المدينة، الدولة' }, // PLACEHOLDER
-    period: { en: 'Start date — Present', ar: 'تاريخ البدء — حتى الآن' }, // PLACEHOLDER
+    role: { en: 'HSE Supervisor', ar: 'مشرف صحة وسلامة مهنية' },
+    company: { en: 'Wadi El Silicon for Electronic Industries', ar: 'شركة وادي السيليكون للصناعات الإلكترونية' },
+    location: { en: 'Egypt', ar: 'مصر' },
+    period: { en: 'November 2025 — Present', ar: 'نوفمبر 2025 — حتى الآن' },
     summary: {
-      en: 'Supporting a safe and healthy workplace through hazard prevention, worker awareness and emergency readiness.',
-      ar: 'المساهمة في بيئة عمل آمنة وصحية من خلال الوقاية من المخاطر، وتوعية العاملين، والاستعداد للطوارئ.',
+      en: 'Responsible for occupational health and safety activities within an electronics manufacturing environment, focusing on risk assessment, workplace inspections, safety awareness, fire protection, and monitoring workplace safety procedures.',
+      ar: 'مسؤول عن أنشطة الصحة والسلامة المهنية داخل بيئة تصنيع الإلكترونيات، مع التركيز على تقييم المخاطر، والتفتيش على أماكن العمل، والتوعية بالسلامة، ومتابعة أنظمة الحماية من الحريق وإجراءات السلامة المهنية.',
     },
     responsibilities: [
       {
-        en: 'Hazard identification and risk assessment for workplace activities.',
-        ar: 'تحديد مصادر الخطر وتقييم المخاطر لأنشطة العمل المختلفة.',
+        en: 'Conducting risk assessments and preparing risk assessment records.',
+        ar: 'إجراء تقييمات المخاطر وإعداد سجلات تقييم المخاطر.',
       },
       {
-        en: 'Delivering safety awareness sessions and toolbox talks for workers.',
-        ar: 'تقديم جلسات توعية بالسلامة ولقاءات Toolbox Talks للعاملين.',
+        en: 'Performing daily inspections of production lines and work areas.',
+        ar: 'تنفيذ التفتيش اليومي على خطوط الإنتاج ومناطق العمل.',
       },
       {
-        en: 'Supporting fire safety, emergency preparedness and evacuation readiness.',
-        ar: 'دعم السلامة من الحريق والاستعداد للطوارئ وجاهزية الإخلاء.',
+        en: 'Preparing and delivering Safety Talk sessions.',
+        ar: 'إعداد وتقديم محاضرات التوعية بالسلامة (Safety Talk).',
       },
       {
-        en: 'Promoting PPE compliance and safe practices for electrical, chemical, lithium battery and ESD hazards.',
-        ar: 'متابعة الالتزام بمهمات الوقاية الشخصية وممارسات العمل الآمن مع المخاطر الكهربائية والكيميائية وبطاريات الليثيوم والـ ESD.',
+        en: 'Monitoring fire protection systems and firefighting equipment.',
+        ar: 'متابعة أنظمة الحماية من الحريق ومعدات مكافحة الحريق.',
       },
       {
-        en: 'Investigating incidents and near misses, and following up on corrective actions.',
-        ar: 'التحقيق في الحوادث والحوادث الوشيكة، ومتابعة تنفيذ الإجراءات التصحيحية.',
+        en: 'Monitoring the proper use of Personal Protective Equipment (PPE).',
+        ar: 'متابعة الاستخدام الصحيح لمعدات الوقاية الشخصية.',
+      },
+      {
+        en: 'Monitoring electrical, lithium battery, and Electrostatic Discharge (ESD) hazards.',
+        ar: 'متابعة مخاطر الكهرباء وبطاريات الليثيوم والكهرباء الاستاتيكية (ESD).',
+      },
+      {
+        en: 'Monitoring the implementation of the 6S system.',
+        ar: 'متابعة تطبيق نظام 6S.',
+      },
+      {
+        en: 'Monitoring contractors and work permits.',
+        ar: 'متابعة المقاولين وتصاريح العمل.',
+      },
+      {
+        en: 'Following up on emergency and evacuation plans.',
+        ar: 'متابعة خطط الطوارئ والإخلاء.',
+      },
+      {
+        en: 'Preparing periodic HSE statistics and reports.',
+        ar: 'إعداد الإحصائيات والتقارير الدورية الخاصة بالسلامة والصحة المهنية.',
       },
     ],
-    tags: ['risk', 'training', 'fire', 'emergency', 'ppe', 'investigation'], // skill ids from skills.js
+    // Skill ids from skills.js, limited to skills named in the responsibilities above.
+    tags: ['risk', 'training', 'fire', 'ppe', 'electrical', 'lithium', 'esd', 'emergency'],
   },
 ]
 
