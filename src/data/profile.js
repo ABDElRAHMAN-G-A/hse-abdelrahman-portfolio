@@ -11,8 +11,8 @@ export const profile = {
   name: { en: 'Abdel Rahman Gamal', ar: 'عبد الرحمن جمال' },
   role: { en: 'HSE Supervisor', ar: 'مشرف صحة وسلامة مهنية' },
   slogan: {
-    en: ['Understand the Hazard.', 'Prevent the Accident.', 'Protect Life.'],
-    ar: ['افهم الخطر.', 'امنع الحادثة.', 'احمِ نفسك.'],
+    en: ['Understand the Hazard.', 'Prevent the Accident.', 'Protect Yourself.'],
+    ar: ['افهم الخطر.', 'امنع الحادثة.', 'احمي نفسك.'],
   },
 
   // Profile photo in /public/images/ (4:5 portrait, 800 x 1000).
