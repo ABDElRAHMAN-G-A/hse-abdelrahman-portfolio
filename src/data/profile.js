@@ -12,7 +12,7 @@ export const profile = {
   role: { en: 'HSE Supervisor', ar: 'مشرف صحة وسلامة مهنية' },
   slogan: {
     en: ['Understand the Hazard.', 'Prevent the Accident.', 'Protect Life.'],
-    ar: ['افهم الخطر.', 'امنع الحادثة.', 'احمِ الحياة.'],
+    ar: ['افهم الخطر.', 'امنع الحادثة.', 'احمِ نفسك.'],
   },
 
   // Profile photo in /public/images/ (4:5 portrait, 800 x 1000).
