@@ -7,7 +7,7 @@ export const translations = {
     meta: {
       title: 'Abdel Rahman Gamal | HSE ABD EL RAHMAN — HSE Supervisor',
       description:
-        'Abdel Rahman Gamal (HSE ABD EL RAHMAN) — HSE Supervisor focused on occupational safety, risk prevention, worker awareness and industrial safety. Understand the Hazard. Prevent the Accident. Protect Life.',
+        'Abdel Rahman Gamal (HSE ABD EL RAHMAN) — HSE Supervisor focused on occupational safety, risk prevention, worker awareness and industrial safety. Understand the Hazard. Prevent the Accident. Protect Yourself.',
     },
     a11y: {
       skip: 'Skip to main content',
@@ -80,7 +80,7 @@ export const translations = {
           text: 'Practical controls, clear procedures and consistent follow-up stop incidents before they happen.',
         },
         {
-          title: 'Protect Life',
+          title: 'Protect Yourself',
           text: 'The purpose behind every inspection and every training session: everyone goes home safe.',
         },
       ],
@@ -165,7 +165,7 @@ export const translations = {
     meta: {
       title: 'عبد الرحمن جمال | HSE ABD EL RAHMAN — مشرف صحة وسلامة مهنية',
       description:
-        'عبد الرحمن جمال (HSE ABD EL RAHMAN) — مشرف صحة وسلامة مهنية، يركز على السلامة المهنية والوقاية من المخاطر وتوعية العاملين والسلامة الصناعية. افهم الخطر. امنع الحادثة. احمِ الحياة.',
+        'عبد الرحمن جمال (HSE ABD EL RAHMAN) — مشرف صحة وسلامة مهنية، يركز على السلامة المهنية والوقاية من المخاطر وتوعية العاملين والسلامة الصناعية. افهم الخطر. امنع الحادثة. احمي نفسك.',
     },
     a11y: {
       skip: 'انتقل إلى المحتوى الرئيسي',
@@ -238,7 +238,7 @@ export const translations = {
           text: 'إجراءات تحكم عملية، وتعليمات واضحة، ومتابعة مستمرة بتوقف الحادثة قبل ما تحصل.',
         },
         {
-          title: 'احمِ الحياة',
+          title: 'احمي نفسك',
           text: 'الهدف من كل جولة تفتيش وكل تدريب: إن كل الناس ترجع بيوتها سالمة.',
         },
       ],
