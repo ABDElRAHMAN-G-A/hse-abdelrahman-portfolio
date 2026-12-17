@@ -97,6 +97,11 @@ export default function About() {
 
           <div className="lg:col-span-7">
             <SectionHeading index="01" eyebrow={t.about.eyebrow} title={t.about.title} id="about-title" />
+            <Reveal className="mt-8">
+              <p className="border-s-2 border-safety-500 bg-safety-500/[0.06] py-4 pe-4 ps-5 text-base font-medium leading-relaxed text-steel-100 sm:py-5 sm:pe-6 sm:ps-6 sm:text-lg">
+                {t.about.summary}
+              </p>
+            </Reveal>
             <Reveal as="p" className="mt-8 text-lg font-medium leading-relaxed text-steel-100 sm:text-xl">
               {t.about.lead}
             </Reveal>
