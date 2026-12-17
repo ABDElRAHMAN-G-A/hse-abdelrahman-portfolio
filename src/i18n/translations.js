@@ -45,6 +45,8 @@ export const translations = {
     about: {
       eyebrow: 'About Me',
       title: 'Safety is not a department. It is a mindset.',
+      summary:
+        'HSE Supervisor with 4+ years of experience in occupational health and safety across industrial and production environments. Experienced in risk assessment, workplace inspections, incident investigation, emergency preparedness, fire safety, permit-to-work systems, and employee safety training. Skilled in implementing 6S practices, monitoring PPE compliance, and identifying workplace hazards to promote a safe and compliant working environment.',
       lead: 'I’m Abdel Rahman Gamal, an HSE Supervisor dedicated to occupational safety, risk prevention and protecting the people who make every workplace run.',
       body: [
         'My work starts with understanding how hazards appear on the ground — where they come from, when they show up and who they can hurt. I then turn that understanding into practical controls, clear instructions and training that workers actually remember on the job.',
@@ -203,6 +205,8 @@ export const translations = {
     about: {
       eyebrow: 'نبذة عني',
       title: 'السلامة مش قسم في الشركة… السلامة طريقة تفكير.',
+      summary:
+        'مشرف صحة وسلامة مهنية بخبرة تزيد عن ٤ سنوات في البيئات الصناعية والإنتاجية. متمكن من تقييم المخاطر، والتفتيش على أماكن العمل، والتحقيق في الحوادث، والاستعداد للطوارئ، والسلامة من الحريق، وأنظمة تصاريح العمل، وتدريب الموظفين على السلامة. متمرس في تطبيق ممارسات 6S، ومتابعة الالتزام بمهمات الوقاية الشخصية، وتحديد مخاطر مكان العمل بما يضمن بيئة عمل آمنة ومطابقة للاشتراطات.',
       lead: 'أنا عبد الرحمن جمال، مشرف صحة وسلامة مهنية (HSE)، شغلي الأساسي هو السلامة المهنية والوقاية من المخاطر وحماية الناس اللي بيشغّلوا كل موقع عمل.',
       body: [
         'بيبدأ شغلي بفهم الخطر على أرض الواقع: بييجي منين، وبيظهر إمتى، وممكن يأذي مين. بعدها بحوّل الفهم ده لإجراءات تحكم عملية، وتعليمات واضحة، وتدريب يفضل في ذهن العامل وهو بيشتغل.',
